@@ -1,0 +1,13 @@
+train: data/train/images
+val: data/valid/images
+test: data/test/images
+
+nc: 1
+names: ['seed-fish']
+
+roboflow:
+  workspace: benihikan
+  project: benih_ikan_hias
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/benihikan/benih_ikan_hias/dataset/1
